@@ -58,7 +58,8 @@ def check_model_files():
     required_files = [
         ("weights/warping_model/flx/12/L/checkpoint", "Left eye model"),
         ("weights/warping_model/flx/12/R/checkpoint", "Right eye model"),
-        ("lm_feat/shape_predictor_68_face_landmarks.dat", "Face landmarks"),
+        # dlib landmark file no longer bundled (MediaPipe replaced it); re-add only if dlib mode is used:
+        # ("lm_feat/shape_predictor_68_face_landmarks.dat", "Face landmarks (dlib mode only)"),
     ]
 
     all_ok = True
