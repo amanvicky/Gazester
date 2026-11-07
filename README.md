@@ -4,9 +4,9 @@ Real-time eye gaze correction using warping-based convolutional neural network.
 
 Uses **MediaPipe** for face detection (cross-platform, no build tools needed).
 
-> **Repo slimmed (Nov 2026):** heavy binaries are no longer in git history (~6 MB repo now).
-> Training **code**, checkpoints and app **weights** all remain. Removed: training images/datasets,
-> and the 95 MB dlib landmark file — MediaPipe replaced dlib. If you ever need dlib mode, drop
+> **Repo slimmed (Nov 2026):** the training datasets and the 95 MB dlib landmark file
+> are no longer in git history — MediaPipe replaced dlib. Training **code**, checkpoints
+> and app **weights** all remain, so the clone is ~25 MB. If you ever need dlib mode, drop
 > [shape_predictor_68_face_landmarks.dat.bz2](http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2)
 > (uncompressed) into `gaze_correction_system/lm_feat/`.
 
