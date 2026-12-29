@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Gazester in your research or work, please cite it as below."
+title: "Gazester"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/Gazester"
+url: "https://github.com/amanvicky/Gazester"
+abstract: "FLX-Gaze: real-time eye gaze correction with CNN warping and MediaPipe face tracking."
+license: MIT
